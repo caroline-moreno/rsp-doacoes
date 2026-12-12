@@ -9,7 +9,7 @@ Projeto Integrador Extensionista II (ADS · UNIMAR). Sistema web para controlar 
 Pré-requisitos: Node.js 18+ e MySQL 8.
 
 ```bash
-git clone https://github.com/SEU-USUARIO/rsp-doacoes.git && cd rsp-doacoes
+git clone https://github.com/caroline-moreno/rsp-doacoes.git && cd rsp-doacoes
 npm install
 ```
 

@@ -6,12 +6,12 @@
 |---|---|
 | Nome completo | Caroline Moreno Alves Bettini |
 | ONG/Empresa | Rede Solidária Pompeia (RSP) |
-| Link do repositório | https://github.com/SEU-USUARIO/rsp-doacoes |
+| Link do repositório | https://github.com/caroline-moreno/rsp-doacoes |
 
 ## 2. Como rodar o projeto
 
 ```
-git clone https://github.com/SEU-USUARIO/rsp-doacoes.git && cd rsp-doacoes
+git clone https://github.com/caroline-moreno/rsp-doacoes.git && cd rsp-doacoes
 npm install
 No MySQL: SOURCE database/schema.sql;
 Copiar .env.example para .env e preencher DB_PASSWORD e JWT_SECRET
