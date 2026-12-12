@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#174d43">
+<meta name="description" content="Gestão de doações e estoque da Rede Solidária Pompeia.">
+<title>Rede Solidária Pompeia</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="aviso" hidden></div>
+
+<main id="login" class="login-shell">
+  <section class="login-story" aria-label="Sobre a Rede Solidária Pompeia">
+    <a class="brand brand-story" href="#" aria-label="Rede Solidária Pompeia">
+      <span class="logo">RSP</span>
+      <span>Rede Solidária<br><strong>Pompeia</strong></span>
+    </a>
+    <div class="story-copy">
+      <span class="eyebrow"><span class="status-dot"></span> Cuidado que chega a quem precisa</span>
+      <h1>Uma rede mais forte começa com <em>cada gesto.</em></h1>
+      <p>Organizamos doações com carinho e responsabilidade para que a solidariedade chegue mais longe.</p>
+    </div>
+    <div class="story-art" aria-hidden="true">
+      <div class="art-sun"></div>
+      <svg class="art-illustration" viewBox="0 0 360 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M56 222C78 198 102 190 135 194C171 198 194 182 218 175C253 165 287 175 310 201V270H56V222Z" fill="#D9E7D7"/>
+        <path d="M89 220L135 175L180 220V269H89V220Z" fill="#E8B95E"/>
+        <path d="M180 220L225 175L271 220V269H180V220Z" fill="#F2D28D"/>
+        <path d="M135 175L180 220L225 175" stroke="#174D43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M89 220L135 175L180 220" stroke="#174D43" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M127 269V231H155V269M198 269V231H226V269" stroke="#174D43" stroke-width="5" stroke-linejoin="round"/>
+        <circle cx="78" cy="145" r="22" fill="#F6F2E9"/>
+        <path d="M72 145H84M78 139V151" stroke="#B96948" stroke-width="4" stroke-linecap="round"/>
+        <path d="M275 105C275 91 286 81 299 81C312 81 323 91 323 105C323 125 299 139 299 139C299 139 275 125 275 105Z" fill="#B96948"/>
+        <path d="M292 104C295 108 303 108 306 104" stroke="white" stroke-width="3" stroke-linecap="round"/>
+        <path d="M147 108C147 95 158 85 171 85C184 85 195 95 195 108C195 128 171 142 171 142C171 142 147 128 147 108Z" fill="#F6F2E9"/>
+        <path d="M164 107C167 111 175 111 178 107" stroke="#B96948" stroke-width="3" stroke-linecap="round"/>
+        <path d="M52 269C73 247 92 244 112 247M257 250C278 241 300 244 319 260" stroke="#174D43" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+      <div class="art-note"><span class="note-icon">♥</span><span><strong>Juntos fazemos a diferença</strong><small>Uma doação de cada vez</small></span></div>
+    </div>
+    <span class="story-footnote">Solidariedade que transforma vidas.</span>
+  </section>
+
+  <section class="login-panel">
+    <form id="f-login" class="login-card">
+      <div class="mobile-brand"><span class="logo">RSP</span></div>
+      <span class="eyebrow">ÁREA DA EQUIPE</span>
+      <h2>Boas-vindas!</h2>
+      <p class="sub">Entre para cuidar de cada detalhe da nossa rede.</p>
+      <label>E-mail<input name="email" type="email" placeholder="voce@exemplo.com" required autocomplete="username"></label>
+      <label>Senha<input name="senha" type="password" placeholder="Sua senha" required autocomplete="current-password"></label>
+      <button class="login-submit">Entrar <span aria-hidden="true">→</span></button>
+      <p class="login-help"><span aria-hidden="true">✦</span> Acesso exclusivo para a equipe da Rede Solidária</p>
+    </form>
+  </section>
+</main>
+
+<div id="app" hidden>
+  <header>
+    <a class="brand brand-app" href="#" aria-label="Rede Solidária Pompeia">
+      <span class="logo">RSP</span>
+      <span>Rede Solidária<strong>Pompeia</strong></span>
+    </a>
+    <nav aria-label="Navegação principal">
+      <button data-aba="familias" class="ativa">Famílias</button>
+      <button data-aba="entrada">Nova entrada</button>
+      <button data-aba="estoque">Estoque e saída</button>
+    </nav>
+    <div class="user-area"><span class="user-avatar" aria-hidden="true">♥</span><span id="quem"></span></div>
+    <button id="sair" class="sec"><span aria-hidden="true">↗</span> Sair</button>
+  </header>
+
+  <main class="app-main">
+  <section id="aba-familias" class="aba">
+    <div class="section-heading"><span class="eyebrow">REDE SOLIDÁRIA POMPEIA</span><h1>Famílias</h1><p>Cadastre e acompanhe as famílias atendidas pela nossa rede.</p></div>
+    <form id="f-fam" class="grade form-card">
+      <div class="form-heading larga"><span class="form-icon">♥</span><span><strong>Dados da família</strong><small>Preencha as informações de quem recebe o apoio.</small></span></div>
+      <input type="hidden" name="id">
+      <label>Responsável<input name="nome_responsavel" required></label>
+      <label>CPF<input name="cpf" inputmode="numeric" maxlength="14" required></label>
+      <label>Pessoas na casa<input name="quantidade_membros" type="number" min="1" value="1"></label>
+      <label>Telefone<input name="telefone"></label>
+      <label class="larga">Endereço<input name="endereco" required></label>
+      <div class="acoes"><button>Salvar</button><button type="button" id="cancela" class="sec" hidden>Cancelar edição</button></div>
+    </form>
+    <div class="table-card"><div class="table-heading"><span><strong>Famílias cadastradas</strong><small>Uma rede de cuidado começa por aqui.</small></span><span class="table-mark" aria-hidden="true">✳</span></div><div class="rolagem"><table><thead><tr><th>Responsável</th><th>CPF</th><th>Pessoas</th><th>Endereço</th><th>Telefone</th><th></th></tr></thead><tbody id="t-fam"></tbody></table></div></div>
+  </section>
+
+  <section id="aba-entrada" class="aba" hidden>
+    <div class="section-heading"><span class="eyebrow">CADA CONTRIBUIÇÃO CONTA</span><h1>Nova entrada</h1><p>Registre os itens recebidos e mantenha o estoque atualizado.</p></div>
+    <form id="f-ent" class="grade form-card">
+      <div class="form-heading larga"><span class="form-icon">＋</span><span><strong>Registrar doação</strong><small>Adicione os detalhes dos itens que chegaram.</small></span></div>
+      <label>Categoria
+        <select name="tipo_insumo" required>
+          <option>Alimento Perecível</option><option>Alimento Não Perecível</option><option>Higiene</option><option>Vestuário</option>
+        </select></label>
+      <label>Descrição do item<input name="descricao_item" placeholder="Ex.: Arroz 5kg" required></label>
+      <label>Quantidade<input name="quantidade" type="number" min="1" required></label>
+      <label>Validade<input name="data_validade" type="date"></label>
+      <p class="dica larga">A validade define a ordem de saída (PEPS): o que vence primeiro sai primeiro. Deixe em branco para itens sem validade.</p>
+      <div class="acoes"><button>Salvar entrada</button></div>
+    </form>
+  </section>
+
+  <section id="aba-estoque" class="aba" hidden>
+    <div class="section-heading"><span class="eyebrow">CUIDADO EM CADA ENTREGA</span><h1>Estoque e saída</h1><p>Acompanhe os itens disponíveis e registre as entregas às famílias.</p></div>
+    <form id="f-saida" class="grade form-card">
+      <div class="form-heading larga"><span class="form-icon">↗</span><span><strong>Registrar saída</strong><small>Os itens com validade mais próxima são priorizados.</small></span></div>
+      <label>CPF da família<input name="cpf" inputmode="numeric" maxlength="14" required></label>
+      <label>Item<select name="descricao_item" id="sel-item" required></select></label>
+      <label>Quantidade<input name="quantidade" type="number" min="1" required></label>
+      <div class="acoes"><button>Registrar saída</button></div>
+    </form>
+    <div class="table-card"><div class="table-heading"><span><strong>Disponibilidade do estoque</strong><small>Confira os itens e suas respectivas validades.</small></span><span class="table-mark" aria-hidden="true">✳</span></div><div class="rolagem"><table><thead><tr><th>Item</th><th>Categoria</th><th>Saldo</th><th>Validade</th><th>Situação</th></tr></thead><tbody id="t-est"></tbody></table></div></div>
+  </section>
+  </main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
